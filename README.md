@@ -20,6 +20,7 @@ Connect the domain there and turn on HTTPS. JSON, JS and WebP should be served c
 | `index.html` | Page structure only: top bar, menu, start page, one `<section data-v>` for each view, footer |
 | `css/site.css` | All styles. Brand colours are the variables on the first line (`--r` teal, `--rd` dark teal, `--rt` pale); `--no` is red and only means wrong or dangerous |
 | `js/app.js` | Routing, lessons, quiz, flashcards, tables, search, start page. `MENU` holds the five parts of the site |
+| `js/ask.js` | 3D room: understands questions the student types, in Kurdish or simple English |
 | `js/motion.js` | Quiet motion: content fades up, numbers count |
 | `subjects/` | Pictures of the subjects, from the 3D anatomy (CC BY-SA 4.0, like `anat/`), `art/` and `sim/` |
 | `js/data.js`, `js/long.js` | Lesson text, tables, laboratory values, tools, links |
