@@ -215,3 +215,5 @@ header{view-transition-name:hd}::view-transition-old(root){animation:vo .16s eas
 .gv{position:absolute;top:calc(40px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);padding:6px 20px;border-radius:12px;background:#07181d;color:#fff;font:700 27px Poppins,sans-serif;z-index:2}.gv.ok{background:#1f8a4a}.gv[hidden]{display:none}.gd{display:grid;gap:10px;margin:14px 0}.gd div{display:grid;grid-template-columns:minmax(110px,.4fr) 1fr;gap:12px}.gd dt{font-weight:700;color:var(--rd)}.gls_ img{width:104px;height:100%;object-fit:cover;align-self:stretch}
 @media(min-width:900px){.gc{inset-inline:auto 28px;left:auto;right:28px;bottom:28px;width:420px;margin:0}}@media(max-height:480px){.gc{max-height:78%;max-width:44%;inset-inline:auto 10px;left:auto;right:10px;margin:0}.gc p{font-size:15.5px}}@media(prefers-reduced-motion:reduce){.rg::after{animation:none}}
 .gv{white-space:nowrap}
+/* the name: ChraMed */
+.logo span{letter-spacing:-.02em}.logo b{color:var(--r);font-weight:inherit}html.ion .logo b{color:inherit}.flg{display:flex;align-items:center;gap:12px;margin-bottom:6px}.flg svg{flex:none}.flg h2{margin:0;font:800 26px Poppins,sans-serif}
