@@ -1,9 +1,9 @@
 /* Accounts with Firebase: email + password, and phone + SMS code when config.js turns it on.
    The start page and the page of each part are open; the lessons and everything else ask for sign-in. With cloud:true in config.js, name, phone and
    study progress are also kept in Firestore, users/{uid}, readable only by that person (firestore.rules). */
-const C=window.NK_CONFIG||{},gated=()=>!['','home','learn','3d','test','tools'].includes(location.hash.slice(1)),lock=()=>document.body.classList.toggle('nkl',!user&&gated());let user=null,ready=false;
+const C=window.NK_CONFIG||{},gated=()=>!['','home','learn','3d','test','tools'].includes(location.hash.slice(1)),lock=()=>document.documentElement.toggleAttribute('data-locked',!user&&gated());let user=null,ready=false;
 if(C.firebase?.apiKey){
-const css=document.createElement('style');css.textContent=`body.nkl main,body.nkl footer{visibility:hidden}#nkl .cl{justify-self:start;border:0;background:none;color:var(--mut);font-weight:700;min-height:44px;padding:0;cursor:pointer}
+const css=document.createElement('style');css.textContent=`[data-locked] main,[data-locked] footer{visibility:hidden}#nkl .cl{justify-self:start;border:0;background:none;color:var(--mut);font-weight:700;min-height:44px;padding:0;cursor:pointer}
 #nkl{border:0;padding:0;margin:auto;width:min(94vw,440px);max-height:94dvh;border-radius:24px;background:#fff;color:var(--ink);overflow:auto}#nkl::backdrop{background:#062a33e0}
 #nkl form{display:grid;gap:14px;padding:26px 24px 24px}#nkl h2{font-size:26px}#nkl label{display:grid;gap:4px;font-weight:700;font-size:15px}#nkl input{direction:ltr;text-align:left}#nkl input[name=name]{direction:rtl;text-align:right}
 #nkl .b{width:100%;min-height:54px;font-size:18px}#nkl .tx{border:0;background:none;color:var(--r);font-weight:700;min-height:44px;padding:0 4px;cursor:pointer;text-align:start}#nkl .er{color:#b3261e;background:var(--nob);border-radius:12px;padding:10px 14px;font-weight:500}#nkl .er.g{color:var(--ok);background:var(--okb)}#nkl .er:empty{display:none}

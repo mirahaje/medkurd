@@ -34,7 +34,7 @@ SOFTWARE.
 
 
 3. 3D anatomy (files anat/*.json except anat/fem.json, and the pictures made from them:
-   anat/*.webp and the opening of the start page, intro/*)
+   anat/*.webp, subjects/*.webp and the opening of the start page, intro/*)
    Z-Anatomy, https://www.z-anatomy.com, https://github.com/LluisV/Z-Anatomy
    By Gauthier Kervyn, Lluis Vinent, Marcin Zielinski and contributors.
    Based on BodyParts3D, (c) The Database Center for Life Science (DBCLS).
