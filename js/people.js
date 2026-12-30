@@ -1,6 +1,6 @@
 /* The people in the 3D room. Models: Microsoft Rocketbox avatar library (MIT licence), cut down for the web and dressed here.
    makeHuman({T,head,body,...}) returns a posable person whose head keeps the old makeHead() interface. */
-import * as T from './lib/three.js';
+import * as T from '../lib/three.js';
 const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z),lerp=(a,b,k)=>a+(b-a)*k,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ss=(a,b,x)=>{const t=cl((x-a)/(b-a));return t*t*(3-2*t)};
 export const dec=(b,A)=>{const x=atob(b),u=new Uint8Array(x.length);for(let i=0;i<x.length;i++)u[i]=x.charCodeAt(i);return new A(u.buffer)};
 const tl=new T.TextureLoader(),cache={},once=(k,f)=>cache[k]||=f();

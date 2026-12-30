@@ -1,5 +1,5 @@
 /* The 3D patient room. createRoom(canvas) builds it; people.js makes the people, decor.js the surfaces, three.js is in lib/. */
-import * as T from './lib/three.js';
+import * as T from '../lib/three.js';
 import {makeHuman} from './people.js';
 import {makeSurfaces,grade,uWind,windy,ao,forest,lawn,paving,sky,outside,plant} from './decor.js';
 const V=(x,y,z)=>new T.Vector3(x,y,z),lerp=(a,b,k)=>a+(b-a)*k,ss=(a,b,x)=>{const t=Math.min(1,Math.max(0,(x-a)/(b-a)));return t*t*(3-2*t)};

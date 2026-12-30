@@ -1,6 +1,6 @@
 /* Close-up scene for hands-on procedures: a forearm with (or without) a cut, the instruments, and a gloved hand.
    Units are centimetres. x runs along the arm (elbow left, wrist right), Y is the distance round the arm; Y grows towards the viewer. */
-import * as T from './lib/three.js';
+import * as T from '../lib/three.js';
 import {skinMat,dec,geom} from './people.js';
 const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z),lerp=(a,b,k)=>a+(b-a)*k,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ss=(a,b,x)=>{const t=cl((x-a)/(b-a));return t*t*(3-2*t)},PI=Math.PI;
 const cv=(w,h,f,srgb=1)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);const t=new T.CanvasTexture(c);if(srgb)t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t};

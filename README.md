@@ -17,15 +17,17 @@ Connect the domain there and turn on HTTPS. JSON, JS and WebP should be served c
 ## Files
 | Path | What it is |
 |---|---|
-| `index.html` | Layout, all CSS, routing, lessons, quiz, flashcards, search |
-| `data.js`, `long.js` | Lesson text, tables, laboratory values, tools, links |
-| `bank.js`, `cases.js` | Questions, flashcards, clinical cases |
-| `anim.js`, `art/` | Animated teaching figures and their pictures |
-| `intro.js`, `intro/` | Opening scroll animation |
-| `anat*.js`, `anat/` | 3D anatomy: pages, viewer, names, diseases, models |
-| `drug*.js`, `mol.json` | Pharmacy section and 3D molecules |
-| `sim*.js`, `people.js`, `decor.js`, `ppl/`, `sim/` | 3D patient room |
-| `skill*.js`, `skl/` | Hands-on procedures |
+| `index.html` | Page structure only: top bar, menu, start page, one `<section data-v>` for each view, footer |
+| `css/site.css` | All styles |
+| `js/app.js` | Routing, lessons, quiz, flashcards, tables, search, start page. `MENU` holds the five parts of the site |
+| `js/data.js`, `js/long.js` | Lesson text, tables, laboratory values, tools, links |
+| `js/bank.js`, `js/cases.js` | Questions, flashcards, clinical cases |
+| `js/anim.js`, `art/` | Animated teaching figures and their pictures |
+| `js/intro.js`, `intro/` | Opening scroll animation |
+| `js/anat*.js`, `anat/` | 3D anatomy: pages, viewer, names, diseases, models |
+| `js/drug*.js`, `mol.json` | Pharmacy section and 3D molecules |
+| `js/sim*.js`, `js/people.js`, `js/decor.js`, `ppl/`, `sim/` | 3D patient room |
+| `js/skill*.js`, `skl/` | Hands-on procedures |
 | `img/` | Medical pictures and instruments |
 | `lib/three.js` | three.js library |
 | `licenses.txt` | Licences of third-party material |

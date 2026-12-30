@@ -1,5 +1,5 @@
 /* Surfaces and scenery made from noise: wood, plaster, cloth, metal, grass, leaves, clouds. Nothing is loaded, everything is computed when the room opens. */
-import * as T from './lib/three.js';
+import * as T from '../lib/three.js';
 const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ss=(a,b,x)=>{const t=cl((x-a)/(b-a));return t*t*(3-2*t)},mix=(a,b,k)=>a+(b-a)*k,hex=h=>{const n=parseInt(h.slice(1),16);return[n>>16,n>>8&255,n&255]};
 export const rng=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 /* tileable value noise, several octaves, 0..1 */

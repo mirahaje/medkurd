@@ -1,6 +1,6 @@
 /* 3D anatomy viewer. Geometry: Z-Anatomy (CC BY-SA 4.0), reduced for the web, in anat/*.json. Surfaces, light, motion and disease effects are computed here.
    Metres; y up; the body faces +z; its left side is +x. */
-import * as T from './lib/three.js';
+import * as T from '../lib/three.js';
 import {fbm,rng} from './decor.js';
 const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lerp=(a,b,k)=>a+(b-a)*k,ss=(a,b,x)=>{const t=cl((x-a)/(b-a));return t*t*(3-2*t)};
 const ga=(x,m,s)=>Math.exp(-(((x-m)/s)**2));

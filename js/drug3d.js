@@ -1,5 +1,5 @@
 /* Drug molecules and how drugs act, drawn from atom positions (mol.json, computed with RDKit) and from simple shapes. Study pictures: sizes and speeds are not to scale. */
-import * as T from './lib/three.js';
+import * as T from '../lib/three.js';
 const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lerp=(a,b,k)=>a+(b-a)*k,ss=(a,b,x)=>{const t=cl((x-a)/(b-a));return t*t*(3-2*t)},C=c=>new T.Color(c);
 const b64=(s,A)=>{const x=atob(s),u=new Uint8Array(x.length);for(let i=0;i<x.length;i++)u[i]=x.charCodeAt(i);return A==Uint8Array?u:new A(u.buffer)};
 let P=null,pr=null;export const mols=()=>pr||(pr=fetch('mol.json').then(r=>r.json()).then(j=>P=j));export const hasMol=i=>!!P?.[i];
