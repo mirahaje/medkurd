@@ -56,3 +56,15 @@ SOFTWARE.
    from the public chemical identifiers (InChI, SMILES) of each drug. The identifiers were looked up in the
    DrugBank table published at https://github.com/dhimmel/drugbank (DrugBank, https://go.drugbank.com).
    The 3D shapes are computed models, not measured ones.
+
+------------------------------------------------------------------------
+Voices of the patients (voice/*)
+
+Made for this site with two Sorani text-to-speech models; pitch, pace and
+breathing were then changed for each patient. No real patient is heard.
+- Men: Vekol-TTS (Sorani, edge) v4, Darvan Shvan, Revge
+  https://huggingface.co/RevgeAI/vekol-tts-ckb-edge  CC BY-NC 4.0
+- Women: F5-TTS Central Kurdish (audiobook-F), Mohammadamini et al., 2026
+  https://huggingface.co/aranemini/central-kurdish-tts  CC BY-NC-ND 4.0
+Both are for NON-COMMERCIAL use: if the site is ever sold, charges money or
+carries advertising, replace the folder voice/ or ask the makers first.
