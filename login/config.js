@@ -4,10 +4,11 @@
 window.NK_CONFIG = {
   firebase: {
     apiKey: "",
-    authDomain: "",
-    projectId: "",
-    appId: ""
+    authDomain: "medkurd-2ac40.firebaseapp.com",
+    projectId: "medkurd-2ac40"
   },
+  // پاشەکەوتکردنی پێشکەوتن و ژمارەی مۆبایل لە Firestore. دوای دروستکردنی Firestore و بڵاوکردنەوەی firestore.rules بیکە بە true.
+  cloud: false,
   // چوونەژوورەوە بە ژمارە و کۆدی SMS. تەنها دوای چالاککردنی Phone لە Firebase بیکە بە true.
   phone: false,
   // کۆدی وڵات بۆ ژمارەی مۆبایل

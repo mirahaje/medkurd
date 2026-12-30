@@ -33,17 +33,13 @@ Connect the domain there and turn on HTTPS. JSON, JS and WebP should be served c
 Every text data file explains its own format in the comment at the top.
 
 ## Data
-Study progress is kept in the visitor's browser: `localStorage` key `nk1` (JSON). There is no server and no account yet.
+Study progress is kept in the visitor's browser: `localStorage` key `nk1` (JSON). It stays on that device unless `cloud` is on.
 Fonts (Poppins, Vazirmatn) load from Google Fonts.
 
-## Adding sign-in: `optional-login/`
-A working Firebase sign-in: email + password, phone with SMS code, and progress saved to the account in Firestore.
-It is NOT connected to this version. It was written for an earlier version of the site, where it was tested with the
-Firebase emulators. To connect it:
-1. Fill in `config.js` with the owner's Firebase project and publish `firestore.rules`.
-2. In `auth.js`, replace the hooks to the old opening page: `window.NKIntro` (`show`, `hide`, `enter`) and the buttons `#in1`, `#in2`.
-   The user's name and sign-out button go into `.ms_` in the side menu.
-3. Correct the import path `./lib/firebase.js` (the bundle is `optional-login/firebase.js`).
+## Sign-in: `login/`
+Firebase accounts (email + password). The start page is open; every other page asks for sign-in. Settings are in `login/config.js`:
+with an empty `apiKey` the whole site is open. `cloud: true` also saves progress and phone numbers in Firestore (create the database and
+publish `login/firestore.rules` first). `phone: true` adds sign-in with an SMS code (needs the paid Blaze plan).
 This is a gate in the browser: the site files stay public. Paid content needs protection on a server.
 
 ## Licences: keep these

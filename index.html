@@ -446,4 +446,5 @@ if(v=='sim')sim.open(h.split('-')[1],h.startsWith('simgo-'),h.startsWith('simdo'
 const dz=$('zoom');document.addEventListener('click',e=>{const b=e.target.closest('.pic');if(b){dz.innerHTML=`<img src="img/${b.dataset.z}.webp" alt="${esc(b.dataset.en)}"><b class="en" dir="ltr">${esc(b.dataset.en)}</b><p>${t(b.dataset.ku)}</p><button class="b">دایبخە</button>`;dz.showModal()}else if(e.target==dz||e.target.closest('#zoom .b'))dz.close()});
 applyFs();addEventListener('hashchange',route);table();deck();quick();route();startFig($('hb'),HERO,64,5,'#c8102e');document.querySelectorAll('[data-i]').forEach(e=>e.insertAdjacentHTML('afterbegin',icon(e.dataset.i,22)));
 }</script>
+<script src="login/config.js"></script><script type="module" src="login/auth.js"></script>
 </body></html>
