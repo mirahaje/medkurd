@@ -1,7 +1,7 @@
 /* Accounts with Firebase: email + password, and phone + SMS code when config.js turns it on.
-   The start page is open to everyone; every other page asks for sign-in. With cloud:true in config.js, name, phone and
+   The start page and the page of each part are open; the lessons and everything else ask for sign-in. With cloud:true in config.js, name, phone and
    study progress are also kept in Firestore, users/{uid}, readable only by that person (firestore.rules). */
-const C=window.NK_CONFIG||{},gated=()=>!['','home'].includes(location.hash.slice(1)),lock=()=>document.body.classList.toggle('nkl',!user&&gated());let user=null,ready=false;
+const C=window.NK_CONFIG||{},gated=()=>!['','home','learn','3d','test','tools'].includes(location.hash.slice(1)),lock=()=>document.body.classList.toggle('nkl',!user&&gated());let user=null,ready=false;
 if(C.firebase?.apiKey){
 const css=document.createElement('style');css.textContent=`body.nkl main,body.nkl footer{visibility:hidden}#nkl .cl{justify-self:start;border:0;background:none;color:var(--mut);font-weight:700;min-height:44px;padding:0;cursor:pointer}
 #nkl{border:0;padding:0;margin:auto;width:min(94vw,440px);max-height:94dvh;border-radius:24px;background:#fff;color:var(--ink);overflow:auto}#nkl::backdrop{background:#14060ae0}
