@@ -3,6 +3,8 @@
 const understand=(()=>{const clean=s=>' '+String(s).toLowerCase().replace(/[\u200c\u200d\u0640\u064b-\u0652]/g,'').replace(/[كﻙ]/g,'ک').replace(/[يىێ]/g,'ی').replace(/ۆ/g,'و').replace(/وو/g,'و').replace(/ڕ/g,'ر').replace(/ڵ/g,'ل').replace(/[ةە]/g,'ه').replace(/ھ/g,'ه').replace(/[^\u0600-\u06ffa-z0-9]+|[؟،؛]/g,' ').replace(/ +/g,' ').trim()+' ';
 const R=[
 ['hello',3,/ (سلاو|سهلام|روژباش|بهیانی باش|ئیواره باش|چونی|چونیت) |پهرستارهکه|ناوی من|ناوم | (slaw|slam|salam|rozh ?bash|roj ?bash|choni|chonit|hello|hi|nawm) /],
+['whofor',7,/بو کیی|بو خوته|بو کهسیکی|بو کی / ],
+['weight',9,/کیشی|کیلو|کیشت| (weight|keshi|kilo) /],
 ['ident',5,/ناوت |ناوی تهواو|ناوت چی|لهدایک|تهمهن|چهند سال(ه|ی|یت|ته)|سالی چهند| (nawt|nawit|ladayk\w*|taman\w*|chand sal\w*|your name|name|birth\w*|how old) /],
 ['calm',4,/مهترسه|خهمت|خهم مهخو|ئارام|دلنیا به|لیرهم|چاک دهبی|باش دهبیت|لهگهلتم| (matrsa|xamt|xam|aram|lerem|leram|relax|calm|worry) /],
 ['teach',4,/ئیستا (دهت|پشکن|چاره|ده)|دهتبهین|پیت دهلیم|چیت بو دهکهین|دهرزییهکت|پشکنینت بو| (petdalem|pet dalem) /],

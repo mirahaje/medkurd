@@ -20,6 +20,8 @@ Connect the domain there and turn on HTTPS. JSON, JS and WebP should be served c
 | `index.html` | Page structure only: top bar, menu, start page, one `<section data-v>` for each view, footer |
 | `css/site.css` | All styles. Brand colours are the variables on the first line (`--r` teal, `--rd` dark teal, `--rt` pale); `--no` is red and only means wrong or dangerous |
 | `js/app.js` | Routing, lessons, quiz, flashcards, tables, search, start page. `MENU` holds the five parts of the site |
+| `js/desk.js`, `js/deskdata.js`, `js/desk3d.js` | The pharmacist’s room (`#pharm`) and the doctor’s room (`#doc`): flow, cases, 3D scene |
+| `js/look.js` | The camera of the 3D rooms: contact shadows, out-of-focus background, glow. Switches itself off on slow devices |
 | `js/voice.js`, `voice/` | Voices of the patients: one mp3 for each line, named by a hash of its text. Change a line and it goes silent until it is recorded again. Non-commercial licence, see `licenses.txt` |
 | `js/ask.js` | 3D room: understands questions the student types, in Kurdish or simple English |
 | `js/motion.js` | Quiet motion: content fades up, numbers count |
