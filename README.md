@@ -18,7 +18,7 @@ Connect the domain there and turn on HTTPS. JSON, JS and WebP should be served c
 | Path | What it is |
 |---|---|
 | `index.html` | Page structure only: top bar, menu, start page, one `<section data-v>` for each view, footer |
-| `css/site.css` | All styles |
+| `css/site.css` | All styles. Brand colours are the variables on the first line (`--r` teal, `--rd` dark teal, `--rt` pale); `--no` is red and only means wrong or dangerous |
 | `js/app.js` | Routing, lessons, quiz, flashcards, tables, search, start page. `MENU` holds the five parts of the site |
 | `js/data.js`, `js/long.js` | Lesson text, tables, laboratory values, tools, links |
 | `js/bank.js`, `js/cases.js` | Questions, flashcards, clinical cases |
