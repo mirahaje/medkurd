@@ -5,8 +5,8 @@ import {makeHuman} from './people.js';
 import {makeSurfaces,grade,uWind,ao,outside,plant} from './decor.js';
 import {createLook} from './look.js';
 const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z),lerp=(a,b,k)=>a+(b-a)*k,ss=(a,b,x)=>{const t=Math.min(1,Math.max(0,(x-a)/(b-a)));return t*t*(3-2*t)};
-const cv=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t};
-const rb=(w,h,d,r=.012)=>{r=Math.min(r,w/2.01,h/2.01,d/2.01);const s=new T.Shape(),x=w/2-r,y=h/2-r;s.absarc(x,y,r,0,Math.PI/2);s.absarc(-x,y,r,Math.PI/2,Math.PI);s.absarc(-x,-y,r,Math.PI,4.712);s.absarc(x,-y,r,4.712,6.2832);const b=Math.min(r*.6,.006),g=new T.ExtrudeGeometry(s,{depth:d-2*b,bevelEnabled:true,bevelSize:b,bevelOffset:-b,bevelThickness:b,bevelSegments:2,curveSegments:5});g.translate(0,0,-(d-2*b)/2);return g};
+export const cv=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t};
+export const rb=(w,h,d,r=.012)=>{r=Math.min(r,w/2.01,h/2.01,d/2.01);const s=new T.Shape(),x=w/2-r,y=h/2-r;s.absarc(x,y,r,0,Math.PI/2);s.absarc(-x,y,r,Math.PI/2,Math.PI);s.absarc(-x,-y,r,Math.PI,4.712);s.absarc(x,-y,r,4.712,6.2832);const b=Math.min(r*.6,.006),g=new T.ExtrudeGeometry(s,{depth:d-2*b,bevelEnabled:true,bevelSize:b,bevelOffset:-b,bevelThickness:b,bevelSegments:2,curveSegments:5});g.translate(0,0,-(d-2*b)/2);return g};
 export async function createDesk(canvas,{kind='pharm',still=false,onProgress=()=>{}}={}){
  const ph=kind=='pharm',R=new T.WebGLRenderer({canvas,antialias:false,powerPreference:'high-performance'});R.setPixelRatio(Math.min(1.75,devicePixelRatio||1));grade(R);R.toneMappingExposure=1.06;const look=createLook(R);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;R.shadowMap.autoUpdate=false;
  const S=new T.Scene();S.background=new T.Color('#e9eef0');S.environment=new T.PMREMGenerator(R).fromScene(new T.RoomEnvironment(),.04).texture;S.environmentIntensity=.50;
