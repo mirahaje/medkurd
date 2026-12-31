@@ -61,5 +61,5 @@ const check=()=>{lock();if(ready&&!user&&gated())open()};addEventListener('hashc
 F.onAuthStateChanged(auth,async u=>{if(!u){user=null;ready=true;guest();check();return}
 if(joining)await joining;let r={d:{}};try{r=await pull(u)}catch(e){console.error(e)}
 if(r.re){location.reload();return}
-user=u;ready=true;bar(u,r.d);lock();if(D.open)D.close()});
+user=u;ready=true;bar(u,r.d);lock();if(D.open){D.close();if(['','#home'].includes(location.hash))location.hash='app'}});
 }
