@@ -22,7 +22,7 @@ export function createLook(R,{force=globalThis.__look,blur=1,ao=1}={}){
  const mBr=mat('uniform sampler2D c;uniform vec2 px;void main(){vec3 s=vec3(0.);for(int y=-1;y<=1;y++)for(int x=-1;x<=1;x++)s+=min(texture2D(c,v+vec2(x,y)*px*1.5).rgb,vec3(5.));s/=9.;float l=max(s.r,max(s.g,s.b));gl_FragColor=vec4(s*smoothstep(.95,2.1,l),1.);}',{c:{value:null},px:{value:new T.Vector2()}});
  const mBl=mat('uniform sampler2D c;uniform vec2 dr;void main(){vec3 s=texture2D(c,v).rgb*.16;for(int i=1;i<7;i++){float w=exp(-float(i*i)*.075)*.15;s+=(texture2D(c,v+dr*float(i)*1.6).rgb+texture2D(c,v-dr*float(i)*1.6).rgb)*w;}gl_FragColor=vec4(s,1.);}',{c:{value:null},dr:{value:new T.Vector2()}});
  const mOut=mat(`uniform sampler2D c,o,f,g;uniform vec2 px;uniform float t,ao;
-  void main(){vec4 b=texture2D(f,v);vec3 s=mix(texture2D(c,v).rgb,b.rgb,smoothstep(.03,.22,b.a));float a=0.;for(int y=-2;y<2;y++)for(int x=-2;x<2;x++)a+=texture2D(o,v+(vec2(x,y)+.5)*px*2.).r;a/=16.;a=mix(1.,a,ao);s*=mix(vec3(a),vec3(1.),vec3(.10,.03,0.)*(1.-a));
+  void main(){vec4 b=texture2D(f,v);{vec3 q=b.rgb*.05;float w=.05;for(int i=0;i<8;i++){float t=float(i)*.7854;vec4 e=texture2D(f,v+vec2(cos(t),sin(t))*px*(i%2==0?2.4:4.4));q+=e.rgb*e.a;w+=e.a;}b.rgb=q/w;}vec3 s=mix(texture2D(c,v).rgb,b.rgb,smoothstep(.03,.22,b.a));float a=0.;for(int y=-2;y<2;y++)for(int x=-2;x<2;x++)a+=texture2D(o,v+(vec2(x,y)+.5)*px*2.).r;a/=16.;a=mix(1.,a,ao);s*=mix(vec3(a),vec3(1.),vec3(.10,.03,0.)*(1.-a));
    s+=texture2D(g,v).rgb*.34;vec2 e=v-.5;s*=1.-dot(e,e)*.34;gl_FragColor=vec4(s,1.);
    #include <tonemapping_fragment>
    #include <colorspace_fragment>
