@@ -56,6 +56,6 @@ Keep `licenses.txt` and the credits in the footer. The 3D anatomy models and the
 `anat/fem.json`, and `intro/`) are CC BY-SA 4.0: credit is required, and changed versions must carry the same licence.
 
 ## The look of the site
-- `css/site.css`: base styles of every page. `css/shell.css`: the top bar and the phone menu. `css/home.css`: the start page.
+- `css/site.css`: base styles of every page. `css/shell.css`: the top bar and the phone menu. `css/home.css`: the start page. `css/parts.css`: the front page of each part.
 - `js/light.js`: the lamp and its rays behind the body on the first screen; `js/intro.js`: the scroll film.
 - `home/`: pictures of the three rooms, wide and tall (`-m`), taken in the site's own 3D rooms.

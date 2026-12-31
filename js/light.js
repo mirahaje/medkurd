@@ -7,7 +7,7 @@ export function LIGHT(){
  float h(vec2 p){p=fract(p*vec2(123.34,345.45));p+=dot(p,p+34.345);return fract(p.x*p.y);}
  float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
  float fb(vec2 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*n(p);p=mat2(1.6,1.2,-1.2,1.6)*p;a*=.5;}return s;}
- void main(){vec2 u=gl_FragCoord.xy/R;u.y=1.-u.y;vec2 p=vec2((u.x-.5)*R.x/R.y,u.y-.242)-M*.012;float r=length(p),a=atan(p.y,p.x);
+ void main(){vec2 u=gl_FragCoord.xy/R;u.y=1.-u.y;vec2 p=vec2((u.x-.5)*R.x/R.y,u.y-.242)-M*.020;float r=length(p),a=atan(p.y,p.x);
  vec2 q=p*1.7+vec2(0.,T*.035);float w=fb(q+1.8*fb(q*.8+vec2(T*.05,-T*.03)));
  vec3 c=vec3(.010,.040,.052)+vec3(.02,.34,.42)*pow(w,2.6)*1.5*smoothstep(1.05,.1,u.y);
  float rr=.194+.004*B,d=r-rr,o=smoothstep(-.012,.01,d);
@@ -24,5 +24,5 @@ export function LIGHT(){
  const P=g.createProgram();for(const[t,s]of[[g.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0,1);}'],[g.FRAGMENT_SHADER,FS]]){const x=g.createShader(t);g.shaderSource(x,s);g.compileShader(x);if(!g.getShaderParameter(x,g.COMPILE_STATUS)){console.warn(g.getShaderInfoLog(x));return null}g.attachShader(P,x)}
  g.linkProgram(P);if(!g.getProgramParameter(P,g.LINK_STATUS))return null;g.useProgram(P);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.bindAttribLocation(P,0,'a');const at=g.getAttribLocation(P,'a');g.enableVertexAttribArray(at);g.vertexAttribPointer(at,2,g.FLOAT,false,0,0);
  const U=k=>g.getUniformLocation(P,k),uR=U('R'),uT=U('T'),uK=U('K'),uB=U('B'),uM=U('M'),uG=U('G');let mx=0,my=0,tx=0,ty=0,dead=false;cv.addEventListener('webglcontextlost',()=>{dead=true});
- addEventListener('pointermove',e=>{if(e.pointerType!='touch'){tx=e.clientX/innerWidth*2-1;ty=e.clientY/innerHeight*2-1}},{passive:true});
- return(w,h,t,k,b,G=1)=>{if(dead)return null;const H=Math.min(560,Math.round(h/2)),W=Math.round(H*w/h);if(cv.width!=W||cv.height!=H){cv.width=W;cv.height=H;g.viewport(0,0,W,H)}mx+=(tx-mx)*.05;my+=(ty-my)*.05;g.uniform2f(uR,W,H);g.uniform1f(uT,t%4000);g.uniform1f(uK,k);g.uniform1f(uB,b);g.uniform1f(uG,G);g.uniform2f(uM,mx,my);g.drawArrays(g.TRIANGLES,0,3);return cv}}
+ const to=e=>{const q=e.touches?.[0]||e;tx=q.clientX/innerWidth*2-1;ty=q.clientY/innerHeight*2-1};for(const k of['pointermove','touchstart','touchmove'])addEventListener(k,to,{passive:true});addEventListener('touchend',()=>{tx=ty=0},{passive:true});
+ const draw=(w,h,t,k,b,G=1)=>{if(dead)return null;const H=Math.min(560,Math.round(h/2)),W=Math.round(H*w/h);if(cv.width!=W||cv.height!=H){cv.width=W;cv.height=H;g.viewport(0,0,W,H)}mx+=(tx-mx)*.05;my+=(ty-my)*.05;g.uniform2f(uR,W,H);g.uniform1f(uT,t%4000);g.uniform1f(uK,k);g.uniform1f(uB,b);g.uniform1f(uG,G);g.uniform2f(uM,mx,my);draw.x=mx;draw.y=my;g.drawArrays(g.TRIANGLES,0,3);return cv};draw.x=draw.y=0;return draw}
