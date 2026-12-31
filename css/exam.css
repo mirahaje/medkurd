@@ -9,3 +9,6 @@
 .xam .vw{display:none}.xam .bub{bottom:86px;z-index:2}.xam .bub small{display:block;margin-top:4px}.xam.po .xs,.xam.po .xv{display:none}.xam.po .bub{display:none}.xam.desk .xs,.xam.desk .xv{display:flex}.xam.desk .bub{display:block}.xam.desk .bub[hidden]{display:none}
 .land.xam .xs{inset:auto;left:0;top:0;bottom:0;width:150px;display:grid;grid-template-columns:1fr 1fr;align-content:center;gap:6px;background:linear-gradient(to right,rgba(6,26,32,.7),transparent);padding:8px}.land.xam .xs button{max-width:none;height:60px;margin:0}.land.xam .xv{left:auto;right:10px}.land.xam .bub{inset-inline:auto;left:auto;right:10px;transform:none;top:64px;bottom:auto;width:36%;margin:0}.land.xam.po .xs{display:none}
 @media(max-width:360px){.xv span{padding:4px 5px}.xv b{font-size:13px}}@media(prefers-reduced-motion:reduce){.xpt i{animation:none}.xf{transition:none}}
+/* the same in the patient's room, where the monitor sits in the corner */
+.rm:not(.dk).land.xam .xs{left:auto;right:calc(6px + env(safe-area-inset-right));top:58px;bottom:0;background:none}.rm:not(.dk).land.xam .bub{right:auto;left:calc(10px + env(safe-area-inset-left));top:136px;width:32%;max-height:calc(100% - 150px)}
+.rm:not(.dk).land.xam .xs [data-x=bed],.rm:not(.dk).land.xam .xs [data-x=list]{background:rgba(6,26,32,.6)}.xs span{white-space:nowrap}.xs [data-x=bed] span{font-size:13px}
