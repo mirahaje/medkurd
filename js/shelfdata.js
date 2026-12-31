@@ -69,7 +69,29 @@ mebo:['Beta-sitosterol (sesame oil)','مەرهەمی گیایی بۆ سووتا�
 panth:['Panthenol + hyaluronic acid + silver','یارمەتی چاکبوونەوەی پێست دەدات','برین و ڕووشانی سادە','لەسەر برینی پاک.','هەستیاریی silver: نا. برینی قووڵ یان چڵکاوی: پزیشک.',''],
 calam:['Calamine','خوران هێور دەکاتەوە','Chickenpox، پێوەدان و خوران','بیهەژێنە، بە لۆکە دایبنێ، و لێی گەڕێ وشک ببێتەوە.','تەنها بۆ دەرەوەی لەش. ناو چاو و دەم: نا.','','منداڵێک chickenpox ی هەیە و زۆری دەخورێت. لۆشنەکە کامەیە؟'],
 h2o2:['Hydrogen peroxide','پاککەرەوە','پاککردنەوەی برینی سادە لە سەرەتادا','تەنها جارێک، ئینجا بە ئاو یان saline بیشۆ.','هەموو ڕۆژێک نا: خانە ساغەکانیش دەکوژێت. ناو برینی قووڵ: هەرگیز.',''],
-bbz:['Benzyl benzoate 25%','دژی گەڕی (scabies)','Scabies','لە ملەوە تا پێ، بە پێی ڕێنمایی. هەموو خێزانەکە لە یەک کاتدا.','بۆ منداڵ بەبێ پزیشک نا. جلوبەرگ و جێگا بە ئاوی گەرم بشۆ. دەسووتێنێتەوە.','','هەموو خێزانەکە شەوان زۆریان دەخورێت: scabies. کام سنووق؟']};
+bbz:['Benzyl benzoate 25%','دژی گەڕی (scabies)','Scabies','لە ملەوە تا پێ، بە پێی ڕێنمایی. هەموو خێزانەکە لە یەک کاتدا.','بۆ منداڵ بەبێ پزیشک نا. جلوبەرگ و جێگا بە ئاوی گەرم بشۆ. دەسووتێنێتەوە.','','هەموو خێزانەکە شەوان زۆریان دەخورێت: scabies. کام سنووق؟'],
+/* the tablets of the prescriptions */
+hydrox:['Hydroxyzine','دژە-histamine ی کۆن','خوران و دڵەڕاوکێ','زۆرجار شەوان، چونکە خەواڵوو دەکات.','بە Hydralazine تێکەڵی مەکە: ناوەکانیان لێک دەچن، بەڵام ئەویان دەرمانی فشارە. شۆفێری مەکە.',''],
+hydral:['Hydralazine','دەمار فراوان دەکات','BP ی بەرز','ڕۆژانە لە کاتی خۆیدا، وەک ڕەچەتەکە.','بە Hydroxyzine تێکەڵی مەکە: ئەویان بۆ خورانە. سەرئێشە و لێدانی خێرای دڵ دەکات.',''],
+metf:['Metformin','شەکری خوێن دادەبەزێنێت','Type 2 diabetes','لەگەڵ خواردن، بۆ ئەوەی گەدە ئازار نەدات.','گورچیلەی لاواز: وریابە. پێش وێنەی CT بە contrast لە دکتۆر بپرسە.','metformin'],
+mtx:['Methotrexate','بەرگری هێور دەکاتەوە','ڕۆماتیزمی جومگە و psoriasis','بۆ ڕۆماتیزم تەنها هەفتەی یەک جار. ڕۆژەکەی لەسەر سنووقەکە بنووسە.','هەرگیز ڕۆژانە نا: دەکوژێت. دووگیانی: نا. ئەگەر تا یان برینی دەمت بوو، بچۆ لای دکتۆر.','methotrexate'],
+dicl:['Diclofenac','ئازار و هەوکردن کەم دەکاتەوە (NSAID)','ئازاری جومگە، پشت و ماسولکە','دوای خواردن.','برینی گەدە، گورچیلەی لاواز، نەخۆشیی دڵ یان warfarin: نا.','diclofenac'],
+warf:['Warfarin','خوێن دەکاتە تەنک','Atrial fibrillation، خوێنی مەیو (DVT، PE)','هەموو ڕۆژێک لە هەمان کاتدا، و INR بە ڕێکی بپشکنە.','Aspirin و ibuprofen ی لەگەڵ مەخۆ. خوێنبەربوون یان پیسایی ڕەش: یەکسەر نەخۆشخانە. دووگیانی: نا.','warfarin'],
+lisi:['Lisinopril','BP دادەبەزێنێت (ACE inhibitor)','BP ی بەرز و لاوازیی دڵ','ڕۆژی یەک جار.','دووگیانی: نا. کۆکەی وشک دەکات. ئاوسانی لێو یان زمان: یەکسەر نەخۆشخانە.','lisinopril'],
+labe:['Labetalol','BP دادەبەزێنێت (beta-blocker)','BP ی بەرز، لە دووگیانیشدا','وەک ڕەچەتەکە، و لەپڕ مەیوەستێنە.','Asthma: نا. لەسەرخۆ هەستە، چونکە گێژ دەبیت.',''],
+losa:['Losartan','BP دادەبەزێنێت (ARB)','BP ی بەرز، گورچیلەی کەسی شەکرە','ڕۆژی یەک جار.','دووگیانی: نا. K⁺ بەرز دەکاتەوە.','losartan'],
+prop:['Propranolol','لێدانی دڵ خاو دەکاتەوە (beta-blocker)','لێدانی خێرای دڵ، لەرزین و ڕێگریی migraine','وەک ڕەچەتەکە، و لەپڕ مەیوەستێنە.','Asthma: نا، چونکە بۆرییەکان دەگرێت. نیشانەکانی شەکری نزم دەشارێتەوە.','propranolol'],
+ntg:['Nitroglycerin','دەماری دڵ فراوان دەکات','ئازاری سنگ (angina)','دابنیشە و بیخە ژێر زمان. قووتی مەدە.','Sildenafil یان tadalafil ی لەگەڵ نا: BP دەڕووخێت. ئەگەر ئازارەکە نەڕۆیشت: یەکسەر فریاکەوتن.','nitroglycerin'],
+sild:['Sildenafil','خوێن بۆ چووک زیاد دەکات (PDE5 inhibitor)','لاوازیی سێکسی پیاو','تەنها ئەگەر دڵت ساغ بێت.','لەگەڵ nitroglycerin: هەرگیز. ئازاری سنگ: یەکسەر نەخۆشخانە.','sildenafil'],
+tada:['Tadalafil','خوێن بۆ چووک زیاد دەکات (PDE5 inhibitor)','لاوازیی سێکسی پیاو، گەورەبوونی پرۆستات','کاریگەرییەکەی لە sildenafil درێژترە.','لەگەڵ nitroglycerin: هەرگیز.','tadalafil'],
+ator:['Atorvastatin','چەوری (LDL) دادەبەزێنێت','کۆلیسترۆڵی بەرز، پاراستنی دڵ','ڕۆژی یەک جار، لە هەر کاتێکدا.','ئازاری توندی ماسولکە و میزی تاریک: بیوەستێنە و بچۆ لای دکتۆر. دووگیانی: نا.','atorvastatin'],
+fol:['Folic acid','ڤیتامین B9','کەمخوێنی، پێش و سەرەتای دووگیانی، لەگەڵ methotrexate','ئەگەر لەگەڵ methotrexate بێت، زۆرجار لە ڕۆژێکی جیاوازدا دەخورێت.','پێش ئەوەی بیدەیتێ دڵنیابە B12 ی کەم نییە.','folicacid'],
+omep:['Omeprazole','ترشی گەدە کەم دەکاتەوە (PPI)','سووتانەوەی گەدە، برینی گەدە و GERD','بەیانیان پێش خواردن. کەپسوولەکە مەجوو.','ئەگەر پیسایی ڕەش، ڕشانەوەی خوێن یان دابەزینی کێش هەبوو: بچۆ لای دکتۆر.','omeprazole'],
+asp:['Aspirin','ئازار کەم دەکاتەوە و ناهێڵێت خوێن بمەیێت','Heart attack، پاراستنی دڵ، ئازار','دوای خواردن.','بۆ منداڵ نا (Reye syndrome). برینی گەدە یان warfarin: وریابە.','aspirin'],
+glip:['Glipizide','پەنکریاس ناچار دەکات insulin دەربدات','Type 2 diabetes','نیو کاتژمێر پێش خواردن. ئەگەر نان ناخۆیت، مەیخۆ.','شەکری نزم دەکات: ئارەقە، لەرزین و گێژی. شتێکی شیرین بخۆ.',''],
+levo:['Levothyroxine','هۆرمۆنی thyroid','کەمکاریی thyroid','بەیانیان بە گەدەی بەتاڵ، نیو کاتژمێر پێش خواردن.','لەگەڵ ئاسن یان calcium مەیخۆ، 4 کاتژمێر لێکیان جیا بکەوە. لێدانی خێرای دڵ: لەوانەیە زۆر بێت.','levothyroxine']};
+/* where the grown-up form is used in another way than the one in the list above */
+const SHA={gpara:'دوای خواردن یان پێشی، وەک یەکە. چەند کاتژمێرێک لە نێوان دوو جاردا هەبێت.',gibu:'دوای خواردن، لەگەڵ ئاوێکی زۆر.',gamox:'لە کاتی خۆیدا بیخۆ و هەموو ڕۆژەکان تەواو بکە، تەنانەت ئەگەر باشیش بوویت.',gbude:'هەموو ڕۆژێک، تەنانەت ئەگەر باشیش بیت. دوای هەر جارێک دەمت بە ئاو بشۆ.'};
 const SHB=[
 ['fever','تا و ئازاری منداڵ','Fever and pain',[
 'Panda|para|syrup|s|#fbf3b0|#3d8fc4|4,Piodol Children|para|syrup|s|#e6edf8|#2c3f8f|0,Panadol|para|Baby & Infant|s|#fbeef3|#1b2f66|0,Adol|para|120 mg / 5 mL|s|#d6358c|#5b9bd8|1,Adol 250|para|250 mg / 5 mL|s|#1e4a34|#e7a41f|1',
@@ -91,6 +113,12 @@ const SHB=[
 'Seroflo 250|salmf|25 / 250 mcg|s|#ffffff|#6b8f3f|4,Airflex|salmf|50 / 250 mcg|b|#ffffff|#2f86d6|2,Tiohaler|tio|18 mcg|b|#ffffff|#4fbf9f|2',
 'Beclate|beclo|50 mcg|s|#ffffff|#8c2f6a|3,Pulmicort|bude|0.5 mg / mL|b|#dfeef0|#7a1f52|3,Budelizer|bude|1 mg / 2 mL|s|#ffffff|#5a3f94|5,Ventolizer|salb|2.5 mg / 2.5 mL|s|#ffffff|#3a5fc0|5,Broncholin S|salb|100 mcg|s|#5d7ea2|#28466e|1',
 'Biotolin|salb|2 mg|t|#ffffff|#4b5560|2,Butalin|salb|2 mg / 5 mL|s|#ffffff|#1f9a86|3,Asmafort|keto|1 mg / 5 mL|s|#ffffff|#1f62c4|5,Prednabene|pred|15 mg / 5 mL|s|#ffffff|#1f4a3a|5']],
+['gen','حەب و کەپسوول','Tablets and capsules',[
+'Paracetamol|para|500 mg|t|#ffffff|#c2452d|2|para,Ibuprofen|ibu|400 mg|t|#ffffff|#3d7a3a|3|ibu,Diclofenac|dicl|50 mg|t|#fdf6e6|#c98a12|5|dicl,Aspirin|asp|300 mg|t|#ffffff|#1f8a4a|4|asp,Prednisolone|pred|5 mg|t|#f3f6fb|#2a5fb0|0|predn,Folic acid|fol|5 mg|t|#fff7da|#d8a516|2|fol',
+'Amoxicillin|amox|500 mg|t|#ffffff|#7a2f5a|5|amox,Azithromycin|azi|250 mg|t|#ffffff|#b03a6e|3|azi,Cetirizine|ceti|10 mg|t|#ffffff|#0f8a8f|4|ceti,Hydroxyzine|hydrox|25 mg|t|#f4f8f1|#4f7f3a|2|hydrox,Omeprazole|omep|20 mg|t|#ffffff|#6a4fa3|5|omep,Levothyroxine|levo|50 mcg|t|#ffffff|#d0653a|0|levo',
+'Hydralazine|hydral|25 mg|t|#f4f1f8|#5f4a8f|2|hydral,Lisinopril|lisi|10 mg|t|#ffffff|#2a5fb0|3|lisi,Losartan|losa|50 mg|t|#ffffff|#1f7f9a|5|losa,Labetalol|labe|100 mg|t|#fdf1ec|#c2452d|0|labe,Propranolol|prop|40 mg|t|#ffffff|#a02c4a|2|prop,Nitroglycerin|ntg|0.4 mg|t|#fff1ef|#b3202c|1|ntg',
+'Metformin|metf|500 mg|t|#ffffff|#2f6cc0|4|metf,Glipizide|glip|5 mg|t|#ffffff|#7a5a0a|3|glip,Atorvastatin|ator|20 mg|t|#eef4fb|#1b2f66|5|ator,Warfarin|warf|5 mg|t|#ffe9ee|#b03a6e|2|warf,Methotrexate|mtx|2.5 mg|t|#fff6d6|#c2452d|0|mtx,Tadalafil|tada|10 mg|t|#ffffff|#c98a12|4|tada',
+'Paracetamol|para|120 mg / 5 mL|s|#fff3ee|#e0662c|4|psyr,Ibuprofen|ibu|100 mg / 5 mL|s|#fff5df|#d8861a|5|isyr,Amoxicillin|amox|250 mg / 5 mL|s|#fdeef4|#b03a6e|1|asyr,Salbutamol|salb|100 mcg|b|#dcebf7|#1f5fa8|5|salb,Budesonide|bude|200 mcg|b|#f5ebe2|#8a4a2a|3|bude,Sildenafil|sild|50 mg|t|#eaf2fb|#1f4aa0|2|sild']],
 ['allergy','هەستیاری','Allergy',[
 'Allefex 120|fexo|120 mg|t|#ffffff|#d9702c|2,Allefex 180|fexo|180 mg|t|#ffffff|#c79a2c|2,Fexofast|fexo|120 mg|t|#ffffff|#c4262e|3,Fexodine|fexo|120 mg|t|#ffffff|#3f86d6|4,Ufexo|fexo|180 mg|t|#4f6872|#22343c|1,Fexotop|fexo|180 mg|t|#ffffff|#3c4650|0',
 'Aerius|desl|5 mg|t|#dfe6fb|#2f3fa6|2,AwaDelor|desl|5 mg|t|#6f8f57|#3f5a2f|1,Histacare|desl|5 mg|t|#ffffff|#8a2f45|2,Deralab|desl|5 mg|t|#ece9f8|#5fae2f|2,Momento|desl|5 mg|t|#ffffff|#2f7a4f|4,Deloday|desl|0.5 mg / mL|s|#8fc3ee|#7ec23a|5',
@@ -108,4 +136,4 @@ const SHB=[
 'Crotaphil-H|crot|cream|c|#ffffff|#7a5f8a|0,Clobederm|clob|0.05%|c|#ffffff|#2f1f6a|2,Xylocaine|lido|5%|c|#dfe8f2|#3f6ca8|2,Zinc oxide|zinc|ointment|c|#ffffff|#1f8a4a|2,MEBO|mebo|0.25%|c|#ffffff|#3a3f46|3,Heal Fast|panth|gel|s|#ffffff|#e0662c|4',
 'Calamine|calam|lotion|l|#f0b9c4|#7a2f5a|1,Hydrogen peroxide|h2o2|solution|s|#ffffff|#1f4aa0|5,Benzyl benzoate|bbz|25%|s|#7a2a1c|#d8b02a|1']]];
 /* flat list: id is the brand in small letters */
-const SHP=[];SHB.forEach((b,i)=>b[3]=b[3].map(r=>r.split(',').map(x=>{const[n,g,s,k,c,d,z]=x.split('|'),o={id:(n=='بايوفين'?'biofen':n).toLowerCase().replace(/[^a-z0-9]+/g,'').replace(/$/,''),n,g,s,k,c,d,z:+z,b:i};SHP.push(o);return o})));
+const SHP=[];SHB.forEach((b,i)=>b[3]=b[3].map(r=>r.split(',').map(x=>{const[n,g,s,k,c,d,z,r]=x.split('|'),o={id:r?'g'+r:(n=='بايوفين'?'biofen':n).toLowerCase().replace(/[^a-z0-9]+/g,'').replace(/$/,''),n,g,s,k,c,d,z:+z,b:i,r};SHP.push(o);return o})));
