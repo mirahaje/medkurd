@@ -1,0 +1,34 @@
+/* The way in: dark and quiet, one very large name, words that fill like water, one clear button. Everything below keeps the same dark look. */
+body.v-home,html:has(body.v-home){background:#04090c}
+.io{height:460vh;height:460lvh;background:#04090c}.iov{background:linear-gradient(to top,#04090c 6%,rgba(4,9,12,.80) 26%,rgba(4,9,12,0) 52%),linear-gradient(rgba(4,9,12,.6),rgba(4,9,12,0) 14%)!important}
+/* thin header, nothing in boxes */
+.v-home header .hb{background:none!important;border:0!important}html.ion header::before{background:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}html.ion header,html.ion header::before{border-color:transparent!important;box-shadow:none!important}
+.iohr,.iosk{background:none!important;border:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;padding:0 4px!important;color:#9fb9c0!important;font-weight:500!important}.iosk:hover{color:#fff!important}.iohr{gap:10px}.iohr span{font:500 12px/1 Poppins,sans-serif;letter-spacing:.22em}.iohr b{font-size:14px!important;letter-spacing:.1em}.iohr i{width:7px;height:7px}.iohr canvas{display:none!important}
+/* first picture */
+.io0 p{font-size:clamp(20px,5.2vw,28px)!important;font-weight:500!important;color:#dbe9ed}
+.ioc .in_.in_{background:#5fd3e8;border-color:#5fd3e8;color:#04222a;font-weight:800;box-shadow:0 14px 44px -8px rgba(70,205,232,.55)}
+.ioc .b.o{background:rgba(255,255,255,.06)!important;border-color:rgba(255,255,255,.28)!important;color:#fff!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none}
+/* the words, in the middle of the screen */
+.iow.iow{align-items:center!important;justify-content:center!important;padding:0 0 calc(var(--sb) + 40px)!important}.w1{--ww:min(80vw,60svh)!important}.w2{--ww:min(82vw,62svh)!important}.w3{--ww:min(84vw,62svh)!important}
+.ioo path{fill:none;stroke:rgba(214,238,244,.42);stroke-width:1.1}.iof path{fill:#eef8fa}.w3 .iof path{fill:#65d9ee}.iow p{margin-top:30px!important;min-width:0!important;color:#9fb9c0}.iow p b{color:#fff}
+/* 01 to 03 */
+.iol.iol{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;width:min(70vw,360px);padding:0;bottom:calc(var(--sb) + 40px + env(safe-area-inset-bottom))!important;font:500 12px/1 Poppins,sans-serif;letter-spacing:.16em}.iol::before{content:none}.iol b{color:#fff;font-weight:500}.iol em{font-style:normal;color:#607a82}.iol span{position:relative;height:9px;background:linear-gradient(rgba(255,255,255,.2),rgba(255,255,255,.2)) 0 4px/100% 1px no-repeat,repeating-linear-gradient(90deg,rgba(255,255,255,.28) 0 1px,transparent 1px 10%) 0 2px/100% 5px no-repeat}.iol u{inset:4px 0 auto 0;height:1px;background:#5cd7ed;transform-origin:left}.iol span i{position:absolute;top:1px;width:7px;height:7px;margin-left:-3px;border-radius:50%;background:#8be6f6;box-shadow:0 0 12px #37cee9}
+/* last picture */
+.io9{gap:26px;padding-bottom:calc(var(--sb) + 20vh)}.io9 small{display:flex;align-items:center;gap:14px;font-size:14.5px;color:#9fb9c0}.io9 small::before,.io9 small::after{content:"";width:38px;height:1px;background:rgba(255,255,255,.25)}.io9 h2{font-size:clamp(40px,11.6vw,88px)}.io9 .b{border-radius:28px!important;min-height:56px}.io9 .b:not(.o){background:#5fd3e8;border-color:#5fd3e8;color:#04222a;font-weight:800;box-shadow:0 14px 44px -8px rgba(70,205,232,.55)}.io9 .b.o{background:none;border-color:rgba(255,255,255,.28)}
+.iox{position:absolute;inset:auto 0 calc(var(--sb) + 26px);display:flex;justify-content:center;align-items:flex-end;gap:1.2vw;padding-inline:20px;max-width:900px;margin-inline:auto;pointer-events:none}.iox svg{flex:573.3 1 0;width:0;height:auto;overflow:visible}.iox .m1{flex-grow:670.8}.iox path{fill:none;stroke:rgba(140,225,240,.20);stroke-width:1.4}
+@media(max-width:860px){.iom.iom{width:min(90vw,66svh)}.io0>.ioc{display:flex!important;flex-wrap:wrap;gap:10px;margin-top:22px;padding-inline:20px;max-width:460px;width:100%}.ioc .in_{flex:1 0 100%!important;min-height:58px}.ioc .b.o{flex:1 1 0!important;min-height:50px;font-size:16px}.io0{padding-bottom:calc(var(--sb) + 10px + env(safe-area-inset-bottom))!important}}
+@media(max-height:480px){.iox,.io9 small{display:none}.io9{padding-bottom:20px}.io0>.ioc{display:flex!important;margin-top:10px;flex-wrap:nowrap}.ioc .in_{flex:1 1 0!important}.ioc .b{min-height:46px!important}.iol.iol{bottom:16px!important}.iow p{margin-top:10px!important}.w1,.w2,.w3{--ww:min(40vw,80svh)!important}.iom.iom{width:auto}}
+.io.sti{height:100svh}
+/* below: the rooms, the devices and all the parts, on the same dark ground */
+.hq,.hg,.hl,[data-v=home]>.w{color:#fff}.hq,.hg{background:#04090c}.hqs em{color:#65d9ee}
+.rmx{background:#0a171c;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}.rmt>p,.hgh p,[data-v=home]>.w .mut,[data-v=home] .intro p{color:#a9c2c9}
+.rmt .b.b{background:#5fd3e8;border-color:#5fd3e8;color:#04222a;border-radius:27px;font-weight:800;box-shadow:none}.rmt .b small{color:#1d4a55}
+.vq{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12);color:#fff}.vq:hover,.vq.on{background:rgba(95,211,232,.14);border-color:#5fd3e8}.vq b{color:#7fdff0}.vq i{background:rgba(95,211,232,.18);color:#8be6f6}
+.hgh .lk{background:none;border:1px solid rgba(255,255,255,.28)}.hgs a{background:#0a171c}.hgs b{background:rgba(4,14,18,.74);color:#fff}
+.bn_{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}.bn{margin-bottom:20px}
+[data-v=home] .intro{padding-block:20px 60px}[data-v=home] .gls.gls{background:#0a171c!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}[data-v=home] .gls *{color:#fff;border-color:rgba(255,255,255,.1)!important}[data-v=home]{padding-bottom:0!important}
+body.v-home>footer{background:#04090c;border-top:1px solid rgba(255,255,255,.12)}
+@media(max-width:860px){.ioc .b.o{flex:1 1 auto!important;white-space:nowrap;padding-inline:14px!important;border-radius:25px!important}}
+.iox path{stroke:rgba(140,225,240,.42)}.iohr,.iosk{color:#d3e4e8!important}
+@media(max-height:480px){.ioc .in_.in_{flex:1 1 auto!important;white-space:nowrap}.io0>.ioc{max-width:640px}.io9 h2{font-size:clamp(28px,12svh,46px)!important}}
+.rmt .b.b{border-radius:27px!important}
