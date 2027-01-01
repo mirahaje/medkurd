@@ -28,3 +28,4 @@
 .dlx [data-v=dlab]{padding:0!important}.zln .b{max-width:none;width:auto;margin:0}.hand .zln{position:sticky;bottom:calc(-22px - env(safe-area-inset-bottom));margin:10px -18px 0;padding:10px 18px calc(14px + env(safe-area-inset-bottom));background:#fff}.hand .dhn{min-height:1.75em;margin:6px 0 0}
 .zlp .zln{display:flex;gap:10px}.zlp .zln .b{flex:1;margin:0}.zlp .zlr b{font-size:17px;line-height:1.7}
 .dlf a{flex:0 0 auto;min-width:max-content}@media(min-width:760px){.dlf{flex-wrap:wrap;overflow:visible;gap:0 22px}}
+.dl section h2 small{font-weight:500;font-size:16px;color:var(--mut)}@media(min-width:760px){.dnr3 .dnrm:last-child{grid-column:1/-1}}
