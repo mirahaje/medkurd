@@ -14,8 +14,8 @@ export function LIGHT(){
  float up=1.-abs(atan(p.x,-p.y))/3.14159,g1=min(1.,G*1.9)*1.12,lit=smoothstep(up-.10,up,g1-.02),tip=exp(-pow((up-g1+.05)/.035,2.))*step(G,.6),g2=smoothstep(.46,1.,G),fl=exp(-pow((G-.62)/.13,2.));float ra=a+T*.022,s=abs(fract(ra*21./6.28318)-.5)*2.,len=.62+.38*sin(mod(floor(ra*21./6.28318),21.)*2.4+T*.5);
  float ray=smoothstep(1.-.02,.10,s+max(d,0.)*3.4/len)*exp(-max(d,0.)*(7.5-2.*B));
  float soft=pow(n(vec2(cos(ra),sin(ra))*4.5+T*.10),2.)*exp(-max(d,0.)*3.2);
- c=mix(vec3(.008,.024,.030),c,g2);c+=o*g2*(1.+1.5*fl)*(vec3(.36,.86,.96)*ray*.34+vec3(.08,.40,.50)*soft*.62);
- float rim=exp(-abs(d)*(d>0.?70.:190.));c+=mix(vec3(1.,.80,.50),vec3(.62,.95,1.),smoothstep(-.6,.7,sin(a*1.+T*.18)))*rim*(.80+.2*B+fl)*lit+vec3(1.,.90,.70)*tip*exp(-abs(d)*42.)*1.5;
+ c=mix(vec3(.008,.024,.030),c,g2);c+=o*g2*(1.+1.5*fl)*(vec3(.62,.84,.88)*ray*.20+vec3(.16,.42,.48)*soft*.80);
+ float rim=exp(-abs(d)*(d>0.?70.:190.));c+=mix(vec3(1.,.80,.50),vec3(.86,.97,1.),smoothstep(-.6,.7,sin(a*1.+T*.18)))*rim*(.80+.2*B+fl)*lit+vec3(1.,.90,.70)*tip*exp(-abs(d)*42.)*1.5;
  c+=vec3(.05,.26,.31)*exp(-abs(d)*8.)*(o*.8+.1)*lit;
  c*=1.-.72*(1.-o)*smoothstep(rr,rr*.55,r);
  float body=smoothstep(.50,.18,abs(p.x))*smoothstep(.07,.20,p.y);c*=1.-.82*body;
