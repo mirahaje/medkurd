@@ -62,3 +62,6 @@ Keep `licenses.txt` and the credits in the footer. The 3D anatomy models and the
 
 ## ددانسازی (`#dent`)
 `js/dentdata.js` وانە، پرسیار، کردار و مادەکانی پێنج ساڵ، `js/dent.js` پەڕەکە، `js/tooth3d.js` ددانەکان بە 3D (بە حیسابکردن دروست دەبن، هیچ فایلێک دانابەزێت)، `css/dent.css` شێوەکەی.
+
+## ژووری ددانساز (`#dchair`)
+`js/dentcases.js` نەخۆشەکان و هەنگاوەکانی چارەسەر، `js/dchair.js` پەڕەکە و نمرە، `js/dental3d.js` ژوورەکە، `js/mouth3d.js` ناو دەم و ئامێرەکان، `css/dchair.css` شێوەکەی، `home/dx-*.webp` وێنەکانی X-ray (لە ددانە 3D ـەکانی خۆمانەوە حیساب کراون)، `voice/dc-*` دەنگەکان.
