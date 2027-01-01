@@ -10,10 +10,10 @@ export function createLook(R,{force=globalThis.__look,blur=1,ao=1}={}){
  const mat=(f,u)=>new T.ShaderMaterial({vertexShader:Q,fragmentShader:'varying vec2 v;'+f,uniforms:{...U,...u},depthTest:false,depthWrite:false});
  const mAO=mat(lin+`uniform sampler2D d;uniform vec2 p,px;uniform float rad;
   vec3 pos(vec2 u){float z=lz(texture2D(d,u).x);return vec3((u*2.-1.)*p*z,-z);}
-  void main(){vec3 P=pos(v);if(-P.z>fr*.9){gl_FragColor=vec4(1.);return;}
-   vec3 r=pos(v+vec2(px.x,0.))-P,l=P-pos(v-vec2(px.x,0.)),u=pos(v+vec2(0.,px.y))-P,b=P-pos(v-vec2(0.,px.y));vec3 N=normalize(cross(abs(r.z)<abs(l.z)?r:l,abs(u.z)<abs(b.z)?u:b));
+  void main(){vec2 c=(floor(v/px-.25)+.5)*px;/* the middle of one depth pixel, or flat tables get stripes */vec3 P=pos(c);if(-P.z>fr*.9){gl_FragColor=vec4(1.);return;}
+   vec3 r=pos(c+vec2(px.x,0.))-P,l=P-pos(c-vec2(px.x,0.)),u=pos(c+vec2(0.,px.y))-P,b=P-pos(c-vec2(0.,px.y));vec3 N=normalize(cross(abs(r.z)<abs(l.z)?r:l,abs(u.z)<abs(b.z)?u:b));
    float a=6.2832*fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715)))),o=0.,R=rad/(-P.z);
-   for(int i=0;i<14;i++){float k=(float(i)+.5)/14.,t=a+float(i)*2.39996;vec2 s=vec2(cos(t),sin(t))*sqrt(k)*R/p*.5;vec3 e=pos(v+s)-P;float dd=dot(e,e),f=max(0.,dot(e,N)-.012*(-P.z)*.35)/(sqrt(dd)+1e-4);o+=f*smoothstep(rad*rad*2.2,0.,dd);}
+   for(int i=0;i<14;i++){float k=(float(i)+.5)/14.,t=a+float(i)*2.39996;vec2 s=vec2(cos(t),sin(t))*sqrt(k)*R/p*.5;vec3 e=pos(c+s)-P;float dd=dot(e,e),f=max(0.,dot(e,N)-.012*(-P.z)*.35)/(sqrt(dd)+1e-4);o+=f*smoothstep(rad*rad*2.2,0.,dd);}
    gl_FragColor=vec4(vec3(clamp(1.-o/14.*2.1,0.,1.)),1.);}`,{d:{value:null},p:{value:new T.Vector2()},px:{value:new T.Vector2()},rad:{value:.34}});
  const mDof=mat(lin+`uniform sampler2D c,d;uniform vec2 px;uniform float fo,am;float coc(float z){return clamp((1./fo-1./z)*am,0.,1.);}
   void main(){float z=lz(texture2D(d,v).x),k=coc(z);vec3 s=texture2D(c,v).rgb;float w=1.;float a=6.2832*fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));

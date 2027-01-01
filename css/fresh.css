@@ -1,0 +1,60 @@
+/* The look of the inner pages: large pictures as doors, soft depth, calm motion. Loaded last. */
+:root{--sh1:0 1px 2px rgba(6,40,50,.06),0 10px 30px -12px rgba(6,40,50,.22);--sh2:0 2px 4px rgba(6,40,50,.08),0 24px 48px -16px rgba(6,40,50,.38);--ease:cubic-bezier(.2,.75,.2,1)}
+body:not(.v-home):not(.insim){background:radial-gradient(900px 480px at 88% -60px,#d3ebef 0,rgba(211,235,239,0) 70%),radial-gradient(700px 420px at 0 240px,#e6f1f0 0,rgba(230,241,240,0) 70%),#f3f7f8;background-attachment:fixed}
+.rows,.gls,.xd,.two button,#lesson aside,.sxc,.df{box-shadow:var(--sh1)}
+/* a door: picture to the edges, words on a dark foot */
+.bg_,.dr4 a,[data-v=app] .lcn{position:relative;display:block!important;overflow:hidden;isolation:isolate;border:0!important;border-radius:26px!important;background:radial-gradient(90% 70% at 50% 30%,#1c5f6c,#07222a 78%)!important;color:#fff!important;text-decoration:none;box-shadow:var(--sh1)!important;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.bg_::after,.dr4 a::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit;background:linear-gradient(180deg,rgba(3,20,26,0) 34%,rgba(3,20,26,.50) 62%,rgba(3,20,26,.90) 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);pointer-events:none}
+.bg_::before{content:none!important}
+.part .ix[data-g] a.bg_ .pi.pi,.bg_ .pi,.dr4 img{position:absolute!important;inset:0;width:100%!important;height:100%!important;margin:0!important;border-radius:0!important;object-fit:cover;aspect-ratio:auto!important;transition:transform 1.1s var(--ease)}
+.bg_>:not(.pi){position:absolute;z-index:2;margin:0!important}
+.bg_ .nx{inset:auto 18px 15px 18px;padding-inline-end:84px;display:block;text-align:start}.bg_ .nx b,.part .ix[data-g] .bg_ b{display:block;color:#fff!important;font-size:20px!important;line-height:1.45;font-weight:800;text-shadow:0 1px 12px rgba(0,0,0,.4)}.bg_ .nx .en{display:block;color:#bfe3ea!important;text-align:right}.bg_ .dsc{display:none;color:#dcebee}
+.bg_ .num{inset:auto auto 16px 16px;display:grid!important;justify-items:center;color:#d4e9ed!important;font-size:13.5px;line-height:1.35;text-align:center}.bg_ .num strong{display:block;color:#fff!important;font:800 25px/1.15 Poppins,sans-serif}
+@media(hover:hover){.bg_:hover,.dr4 a:hover,[data-v=app] .lcn:hover{transform:translateY(-5px)!important;box-shadow:var(--sh2)!important}.bg_:hover .pi,.dr4 a:hover img{transform:scale(1.05)}}
+.bg_:active,.dr4 a:active,[data-v=app] .lcn:active{transform:scale(.98)!important}
+body:not(.v-home) .part .ix[data-g]:has(.bg_){display:grid;background:none!important;border:0!important;border-radius:0!important;overflow:visible;gap:14px!important;box-shadow:none}
+body:not(.v-home) .part .ix[data-g] a.bg_{padding:0!important;min-height:0;border:0!important;border-radius:26px!important;box-shadow:var(--sh1)!important}body:not(.v-home) .part .ix[data-g] .b-sim .nx b{text-wrap:balance}
+/* tools keep their list, on one lifted surface */
+.part .ix[data-g]:not(:has(.bg_)){box-shadow:var(--sh1)}
+@media(max-width:860px){
+body:not(.v-home) .part .ix[data-g]:has(.bg_){grid-template-columns:1fr 1fr!important}
+.bg_{aspect-ratio:1/1.12}.bg_ .nx{inset:auto 14px 12px 14px;padding:0}.part .ix[data-g] .bg_ b{font-size:17px!important}.bg_ .nx .en{font-size:13px}.bg_ .num{inset:12px auto auto 12px;display:flex!important;align-items:baseline;gap:5px;padding:4px 11px;border-radius:20px;background:rgba(3,22,28,.72);font-size:13px}.bg_ .num strong{font-size:15px}
+.b-sim,.v-test .bg_:first-child{grid-column:1/-1;aspect-ratio:16/10.5}.b-sim .nx b,.v-test .bg_:first-child .nx b{font-size:24px!important}
+.b-sim .dsc,.v-test .bg_:first-child .dsc{display:block;font-size:14.5px;margin-top:2px}.b-sim .en,.v-test .bg_:first-child .en{display:none!important}
+.b-anat{grid-row:span 2;aspect-ratio:auto}
+}
+@media(min-width:861px){
+body:not(.v-home) .part .ix[data-g]:has(.bg_){grid-template-columns:repeat(12,1fr)!important;grid-auto-rows:270px;gap:20px!important}
+.part .ix[data-g] .bg_{grid-column:span 4}.v-3d .b-sim{grid-column:span 7!important;grid-row:span 2}.v-3d .b-anat{grid-column:span 5!important;grid-row:span 2}.v-3d .b-simdo,.v-3d .b-gear,.v-3d .b-pharm,.v-3d .b-doc{grid-column:span 3!important}
+.v-test .ix[data-g]{grid-auto-rows:400px!important}.bg_ .dsc{display:block}.b-simdo .dsc,.b-gear .dsc,.b-pharm .dsc,.b-doc .dsc{display:none}.b-sim .nx b,.b-anat .nx b{font-size:30px!important}.bg_ .nx .en{display:none}}
+/* anatomy stands on its own light */
+.bg_ .dk{object-fit:cover}.b-anat,.d-anat{background:radial-gradient(70% 46% at 50% 34%,#3fa5b8 0,#14505d 45%,#06222a 92%)!important}
+/* the test page: one question under the doors */
+.v-test .part .oneq{display:block!important;margin-top:26px;padding:20px;border-radius:26px;background:#fff;box-shadow:var(--sh1)}.v-test .part .oneq h3{font-size:19px;margin:0 0 10px}
+/* first screen */
+.dr4{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.dr4 a{aspect-ratio:1/1.02}.dr4 .d-anat{grid-row:span 2;aspect-ratio:auto}.dr4 .d-anat img{object-position:50% 8%}.dr4 .d-drug{grid-column:1/-1;aspect-ratio:16/6.4}.dr4 .d-pharm img{object-position:50% 42%}.dr4 .d-simdo img{object-position:80% 46%}.dr4 .d-sim img{object-position:50% 60%}.dr4 span{position:absolute;inset:auto 15px 12px 15px;z-index:2}.dr4 b{display:block;font-size:17.5px;line-height:1.5;font-weight:800;text-shadow:0 1px 12px rgba(0,0,0,.45)}.dr4 small{display:block;color:#cfe6eb;font-size:13.5px;line-height:1.5}
+.dr4 .d-simdo{grid-column:2}
+@media(min-width:861px){.dr4{margin-top:0;gap:16px;grid-auto-rows:minmax(0,1fr)}.dr4 a{aspect-ratio:auto;min-height:176px}.dr4 .d-drug{grid-column:auto;aspect-ratio:auto}.dr4 .d-simdo{grid-column:auto}.dr4 .d-anat{grid-row:span 2}}
+[data-v=app] .lcn{display:grid!important}
+/* arrival: cards rise once */
+@media(prefers-reduced-motion:no-preference){.bg_,.dr4 a{animation:rise .7s var(--ease) backwards}.bg_:nth-child(2),.dr4 a:nth-child(2){animation-delay:.06s}.bg_:nth-child(3),.dr4 a:nth-child(3){animation-delay:.12s}.bg_:nth-child(4),.dr4 a:nth-child(4){animation-delay:.18s}.bg_:nth-child(n+5),.dr4 a:nth-child(n+5){animation-delay:.24s}@keyframes rise{from{opacity:0;transform:translateY(22px) scale(.98)}}}
+/* my page: the week on a deep card */
+.stp_{background:radial-gradient(120% 120% at 100% 0,#14606f,#06222a 70%)!important;border-radius:26px!important;box-shadow:var(--sh1)}
+/* the head of the anatomy page */
+body .ahr{min-height:clamp(330px,46vh,480px)!important;border-radius:28px;background:radial-gradient(60% 60% at 24% 36%,#2f8fa2 0,#124a57 44%,#05191f 92%);box-shadow:var(--sh1);overflow:hidden}body .ahr picture{top:18px}body .ahr img{object-fit:cover;object-position:50% 0}.ag a{border-radius:22px;box-shadow:var(--sh1)}
+@media(max-width:480px){body .ahr picture{left:-12%;width:72%}body .ahr{grid-template-columns:1fr 1.1fr}body .ahr>div{grid-column:1;justify-self:start}}
+@media(min-width:861px){.apx{grid-template-rows:auto 1fr}.apd{grid-column:2;grid-row:1/3}.apg{grid-column:1}.apg .agh{margin-top:26px!important}}
+@media(max-width:480px){body .ahr h1{text-wrap:balance;margin-bottom:14px!important}}
+@media(min-width:861px){.apx .apg .agh:first-child{margin-top:28px!important}}
+/* choices: one drawn arrow on every phone and browser */
+select{appearance:none;-webkit-appearance:none;border-radius:16px!important;border:1px solid #cfe0e4!important;box-shadow:var(--sh1);padding-inline-end:38px!important;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%230f7389' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E") no-repeat left 12px center!important}
+/* flashcards: a card with weight */
+.fcf:not(.k){background:radial-gradient(130% 90% at 85% 0,#2391a8 0,#0f7389 42%,#073f4d 100%)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}.fcx{filter:drop-shadow(0 22px 30px rgba(6,50,62,.25))}
+/* main buttons */
+.b:not(.o){background-image:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,0) 60%);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 8px 20px -8px rgba(8,70,86,.55);border-radius:16px}.b.o{border-radius:16px}
+/* calculators and animations: numbered teal mark before each name */
+.v-calc .cg article,.mot,.v-motion details{box-shadow:var(--sh1);border-radius:20px!important}
+.qtl button{border-radius:20px!important;box-shadow:var(--sh1);transition:transform .35s var(--ease)}.qtl button:active{transform:scale(.97)}.qtl button[aria-pressed=true]{background:radial-gradient(130% 130% at 100% 0,#1a7184,#06222a 75%)!important}
+.crl>a,.gcd{box-shadow:var(--sh1)}
+/* a phone held sideways, or a small tablet */
+@media(min-width:600px) and (max-width:860px){[data-v=app] .lcn{aspect-ratio:16/7!important}.dr4{grid-template-columns:repeat(4,1fr)}.dr4 .d-anat{grid-row:auto;aspect-ratio:1/1.02}.dr4 .d-simdo{grid-column:auto}.dr4 .d-drug{display:none}body:not(.v-home) .part .ix[data-g]:has(.bg_){grid-template-columns:repeat(3,1fr)!important}.b-sim,.v-test .bg_:first-child{grid-column:span 2;aspect-ratio:auto}.b-anat{grid-row:auto;aspect-ratio:1/1.12}.v-test .bg_:first-child{grid-column:auto;aspect-ratio:1/1.12}.b-doc{grid-column:1/-1;aspect-ratio:16/6}}

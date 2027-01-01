@@ -66,7 +66,7 @@ export async function createSkill(canvas,{cut=1,drape=1,still=false,onProgress=(
  mkT('lido',g=>{syringe(g,{r:.55,len:5.2,liquid:'#f3efdc',needle:2.4,nw:.028,fillTo:.8})});
  mkT('flush',g=>{syringe(g,{r:.62,len:5,liquid:'#dff1f8',fillTo:.8})});
  mkT('forceps',g=>{const a=[];for(const s of[-1,1]){const q=new T.Group();g.add(q);M_(bar([[s*.03,0,0],[s*.16,1.4,0],[s*.42,4.6,0],[s*.40,8.0,0],[s*.06,11.4,0]],[.07,.15,.40,.36,.30],[.035,.05,.055,.055,.05]),satin,0,0,0,q);for(let i=0;i<7;i++)M_(new T.BoxGeometry(.05,.05,.62),steel,s*.455,4.6+i*.28,0,q);a.push(q)}g.jaw=v=>{a[0].rotation.z=v;a[1].rotation.z=-v;a[0].position.x=11.4*Math.sin(v);a[1].position.x=-11.4*Math.sin(v)};g.jaw(.012)});
- mkT('swab',g=>{ringed(g,{jaw:1.8,box:6.2,len:18.5,jw:.2});g.jaw(.02);const b=new T.IcosahedronGeometry(.82,5),p=b.attributes.position;for(let i=0;i<p.count;i++){const v=pA.fromBufferAttribute(p,i),k=1+.05*Math.sin(v.x*9+v.y*7)*Math.sin(v.z*8);p.setXYZ(i,v.x*k,v.y*k*.92,v.z*k)}b.computeVertexNormals();M_(b,stain('#8a4a1c'),0,.72,0,g)});
+ mkT('swab',g=>{ringed(g,{jaw:1.8,box:6.2,len:18.5,jw:.2});g.jaw(.02);const b=new T.SphereGeometry(.82,56,40),p=b.attributes.position;for(let i=0;i<p.count;i++){const v=pA.fromBufferAttribute(p,i),k=1+.05*Math.sin(v.x*9+v.y*7)*Math.sin(v.z*8);p.setXYZ(i,v.x*k,v.y*k*.92,v.z*k)}b.computeVertexNormals();M_(b,stain('#8a4a1c'),0,.72,0,g)});
  mkT('chg',g=>{const p=pad(3.0,.5,2.6,stain('#dfeef2'));p.position.y=.27;p.castShadow=true;g.add(p)});
  mkT('holder',g=>{ringed(g,{jaw:1.7,box:3.1,len:16.5,jw:.19,ins:1});g.jaw(.03)});
  mkT('scissors',g=>{ringed(g,{box:4.2,len:15.6,blade:1,mat:steel});g.jaw(.10)});

@@ -33,23 +33,32 @@ SOFTWARE.
 
 
 
-3. 3D anatomy (files anat/*.json except anat/fem.json, and the pictures made from them:
-   anat/*.webp, subjects/*.webp and the opening of the start page, intro/*)
+   meshoptimizer decoder (lib/meshopt.js), https://github.com/zeux/meshoptimizer, MIT licence
+   Copyright (c) 2016-2026 Arseny Kapoulkine
+
+
+3. 3D anatomy (files anat/*.bin except anat/fem.bin and anat/skin.bin, and the pictures made from them:
+   anat/hero.webp, anat/t-*.webp, subjects/*.webp and the opening of the start page, intro/*)
    Z-Anatomy, https://www.z-anatomy.com, https://github.com/LluisV/Z-Anatomy
    By Gauthier Kervyn, Lluis Vinent, Marcin Zielinski and contributors.
    Based on BodyParts3D, (c) The Database Center for Life Science (DBCLS).
    Licence: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0),
    https://creativecommons.org/licenses/by-sa/4.0/
    Changed for this site: parts joined into larger structures, fewer triangles, new surface data,
-   shorts added to the skin figure, colours and disease effects drawn by the site.
+   colours and disease effects drawn by the site.
    These changed files and pictures are offered under the same licence, CC BY-SA 4.0.
 
-4. Female reproductive organs (file anat/fem.json)
+4. Female reproductive organs (file anat/fem.bin)
    HuBMAP Human Reference Atlas 3D reference organs, https://humanatlas.io
    Models by Kristen Browne and Heidi Schlehlein (NIAID/NIH), from the Visible Human Project female.
    Licence: Creative Commons Attribution 4.0 International (CC BY 4.0),
    https://creativecommons.org/licenses/by/4.0/
    Changed for this site: placed in the pelvis of the other model, fewer triangles.
+
+   The outer figure, its skin, hair and eyes (files anat/skin.bin, skin.webp, hair.webp, face.webp)
+   MakeHuman base mesh and textures, http://www.makehumancommunity.org
+   By Data Collection AB, Joel Palmius, Jonas Hauquier and the MakeHuman community. Public domain (CC0 1.0).
+   Changed for this site: posed and fitted over the skeleton of section 3, shorts drawn by the site.
 
 5. Drug molecules (file mol.json)
    Atom positions and flat formulas were computed for this site with RDKit (https://www.rdkit.org, BSD licence)
