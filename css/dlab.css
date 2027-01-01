@@ -29,3 +29,8 @@
 .zlp .zln{display:flex;gap:10px}.zlp .zln .b{flex:1;margin:0}.zlp .zlr b{font-size:17px;line-height:1.7}
 .dlf a{flex:0 0 auto;min-width:max-content}@media(min-width:760px){.dlf{flex-wrap:wrap;overflow:visible;gap:0 22px}}
 .dl section h2 small{font-weight:500;font-size:16px;color:var(--mut)}@media(min-width:760px){.dnr3 .dnrm:last-child{grid-column:1/-1}}
+
+/* working a laboratory machine */
+.lkd{margin:0;padding-inline-start:1.4em}.lkd li{margin:2px 0}.zlb .lkb{background:var(--rd);border-color:var(--rd);color:#fff;min-height:50px;padding:0 20px;font-size:17px}.zlb .lkm[aria-pressed=false]{color:var(--mut);text-decoration:line-through}
+.lkr{position:absolute;left:0;top:0;width:0;height:0;pointer-events:none}.lkr[hidden]{display:none}.lkr::before,.lkr::after{content:'';position:absolute;left:-22px;top:-22px;width:44px;height:44px;box-sizing:border-box;border:3px solid #fff;border-radius:50%;box-shadow:0 0 0 2px var(--rd),inset 0 0 0 2px var(--rd)}.lkr::after{animation:lkr 1.5s ease-out infinite}@keyframes lkr{from{transform:scale(.7);opacity:1}to{transform:scale(1.7);opacity:0}}@media(prefers-reduced-motion:reduce){.lkr::after{animation:none}}
+.lkp h1{font-size:22px;line-height:1.7}.lkn{margin:0;color:var(--mut);font-size:15px}.lkc{margin:4px 0;font-weight:700;color:var(--rd)}.lkw{height:8px;margin:12px 0;border-radius:4px;background:#d5e2e5;overflow:hidden}.lkw i{display:block;height:100%;background:var(--r);transform:scaleX(0);transform-origin:right}
