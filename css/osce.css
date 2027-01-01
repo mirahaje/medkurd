@@ -28,4 +28,3 @@
 .at-door .ozw{align-items:center;justify-items:start;padding:32px 48px}.ozp{width:min(460px,42vw);padding:28px}.oz.in.pat .ozw{grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.oze{padding:22px 26px}.ozl{height:38svh}.ozl.tall{height:44svh}.ozt{padding-inline:22px!important}}
 @media(max-height:520px) and (max-width:1000px) and (orientation:landscape){.oz.in.pat .ozw{grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}.ozt output{font-size:20px;padding:6px 10px}.at-door .ozw{justify-items:start}.ozp{max-width:62vw;padding:14px 18px}.ozl,.ozl.tall{height:42svh}}
 @media(prefers-reduced-motion:reduce){.ozfd{transition:none}}
-@media(max-width:599px){body.v-3d .part .ix[data-g] a.b-doc{grid-column:1/-1;aspect-ratio:16/8.4}}
