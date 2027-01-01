@@ -1,6 +1,7 @@
 /* Free questions to the simulated patient. understand(text, allowed ids) finds which question of ACT the words mean.
    Works without a server, for Kurdish in Arabic or Latin letters and for simple English. Each rule: id, weight, pattern on the cleaned text. */
-const understand=(()=>{const clean=s=>' '+String(s).toLowerCase().replace(/[\u200c\u200d\u0640\u064b-\u0652]/g,'').replace(/[كﻙ]/g,'ک').replace(/[يىێ]/g,'ی').replace(/ۆ/g,'و').replace(/وو/g,'و').replace(/ڕ/g,'ر').replace(/ڵ/g,'ل').replace(/[ةە]/g,'ه').replace(/ھ/g,'ه').replace(/[^\u0600-\u06ffa-z0-9]+|[؟،؛]/g,' ').replace(/ +/g,' ').trim()+' ';
+const kclean=s=>' '+String(s).toLowerCase().replace(/[\u200c\u200d\u0640\u064b-\u0652]/g,'').replace(/[كﻙ]/g,'ک').replace(/[يىێ]/g,'ی').replace(/ۆ/g,'و').replace(/وو/g,'و').replace(/ڕ/g,'ر').replace(/ڵ/g,'ل').replace(/[ةە]/g,'ه').replace(/ھ/g,'ه').replace(/[^\u0600-\u06ffa-z0-9]+|[؟،؛]/g,' ').replace(/ +/g,' ').trim()+' ';
+const understand=(()=>{const clean=kclean;
 const R=[
 ['hello',3,/ (سلاو|سهلام|روژباش|بهیانی باش|ئیواره باش|چونی|چونیت) |پهرستارهکه|ناوی من|ناوم | (slaw|slam|salam|rozh ?bash|roj ?bash|choni|chonit|hello|hi|nawm) /],
 ['whofor',7,/بو کیی|بو خوته|بو کهسیکی|بو کی / ],
