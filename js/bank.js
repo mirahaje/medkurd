@@ -1450,7 +1450,7 @@ mL/hr چۆن؟|mL ÷ کاتژمێر|30 خولەک = 0.5 کاتژمێر.
 # antidotes
 دژەژەهری heparin و warfarin؟|Protamine، Vitamin K|پشکنین: aPTT بۆ heparin، INR بۆ warfarin.
 دژەژەهری acetaminophen؟|Acetylcysteine|زوو باشترینە، تەنانەت بەبێ نیشانە.
-دژەژەهری magnesium و digoxin؟|Calcium gluconate، Digibind|لەگەڵ digoxin یەکەم K⁺ بپشکنە.
+دژەژەهری magnesium و digoxin؟|Calcium gluconate، DigiFab|لەگەڵ digoxin یەکەم K⁺ بپشکنە.
 # suffix-heart
 -pril: سێ شت کە دەیپشکنیت؟|کۆکەی وشک، K⁺، ئاوسانی لێو|ئاوسان: هەرگیز جارێکی تر.
 -olol: کەی نایدەیت؟|HR خوار 60، SBP خوار 90، asthma|نیشانەی شەکری نزمیش دەشارێتەوە.
@@ -1662,7 +1662,7 @@ Lactulose بۆ چی؟|دەرکردنی ammonia|2–3 پیسایی نەرم لە 
 گومانی appendicitis: سێ «نا»؟|گەرمی، laxative، خواردن|نەمانی لەپڕی ئازار: تەقین.
 Murphy’s sign؟|هەناسە دەوەستێت لە ژێر پەراسووی ڕاست|Cholecystitis.
 # gcs
-GCS خوار 8؟|ڕێڕەوی هەناسە بپارێزە|3 کەمترین، 15 باشترین.
+GCS ی 8 یان کەمتر؟|ڕێڕەوی هەناسە بپارێزە|3 کەمترین، 15 باشترین.
 دابەزینی چەند خاڵ گرنگە؟|2|دەستبەجێ پزیشک.
 # seizures
 لە کاتی گەشکەدا؟|سەر بپارێزە، کات بگرە، لا|هیچ مەخەرە دەمی، مەیگرە.
