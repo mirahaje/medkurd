@@ -1,0 +1,18 @@
+/* Motion over the finished pages: organs move the way they do in the body, cards lean to the finger, buttons answer a touch. Loaded last; changes no layout or colour. */
+@media(prefers-reduced-motion:no-preference){
+/* organs */
+img[src$="/heart.webp"]{animation:lub 1.05s ease-in-out infinite;transform-origin:50% 60%}@keyframes lub{0%,46%,100%{scale:1}12%{scale:1.05}22%{scale:1.006}32%{scale:1.03}}
+img:is([src$="/lungs.webp"],[src$="/i-lungs.webp"]){animation:brth 4.2s ease-in-out infinite;transform-origin:50% 20%}@keyframes brth{50%{scale:1.055 1.04}}
+img:is([src$="/brain.webp"],[src$="/i-brain.webp"],[src$="/i-skull.webp"]){animation:nod_ 7s ease-in-out infinite}@keyframes nod_{50%{rotate:3deg;scale:1.02}}
+img:is([src$="/peds.webp"],[src$="/pharm.webp"],[src$="/i-capsule.webp"],[src$="/labs.webp"]){animation:roc_ 4.5s ease-in-out infinite;transform-origin:50% 90%}@keyframes roc_{25%{rotate:-2.5deg}75%{rotate:2.5deg}}
+img:is([src$="/gut.webp"],[src$="/kidney.webp"],[src$="/liver.webp"],[src$="/endo.webp"],[src$="/vessel.webp"]){animation:sft 5s ease-in-out infinite}@keyframes sft{50%{scale:1.03}}
+/* only what is on the screen moves */
+img.off_{animation-play-state:paused!important}
+/* a card leans to the finger and the light goes with it */
+.ln_.ln_.ln_{transform:perspective(700px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--sc,1));transition:transform .5s cubic-bezier(.2,.8,.2,1);will-change:transform}.ln_.hold{transition-duration:.12s;--sc:.975}
+.ln_>.lit_{position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:3;opacity:0;transition:opacity .35s;background:radial-gradient(220px circle at var(--lx,50%) var(--ly,50%),rgba(190,240,250,.30),transparent 70%)}.ln_.hold>.lit_,.ln_.ov>.lit_{opacity:1}
+/* touch on a button: a ring spreads from the finger */
+.rp_{position:absolute;border-radius:50%;pointer-events:none;background:currentColor;opacity:.22;translate:-50% -50%;animation:rpl .6s ease-out forwards}@keyframes rpl{from{scale:0}to{scale:1;opacity:0}}
+/* room pictures slide a little behind their frame while the page moves */
+@supports(animation-timeline:view()){.rmx picture img{transform-origin:50% 0;animation:pan_ linear both;animation-timeline:view()}@keyframes pan_{from{transform:scale(1.06) translateY(-5%)}to{transform:scale(1.06)}}}
+}
