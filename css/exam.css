@@ -1,7 +1,7 @@
 /* The examination in the doctor's room (js/exam.js) */
-.xs{position:absolute;inset-inline:0;bottom:0;display:flex;gap:6px;overflow-x:auto;padding:8px 10px;background:linear-gradient(to top,rgba(6,26,32,.82),rgba(6,26,32,.5) 70%,transparent);scrollbar-width:none;z-index:3}.xs[hidden]{display:none}.xs::-webkit-scrollbar{display:none}
-.xs button{flex:1 0 60px;max-width:96px;height:62px;display:grid;place-items:center;align-content:center;gap:2px;border:0;border-radius:12px;background:#fff;color:var(--rd);font:inherit;font-size:14px;font-weight:700;line-height:1.35;cursor:pointer}.xs button[aria-pressed=true]{background:var(--r);color:#fff}.xs button:first-child{margin-inline-start:auto}.xs button:last-child{margin-inline-end:auto}
-.xs [data-x=bed],.xs [data-x=list]{background:rgba(255,255,255,.16);color:#fff}
+div.xs{position:absolute;inset-inline:0;bottom:0;display:flex;gap:6px;overflow-x:auto;padding:8px 10px;background:linear-gradient(to top,rgba(6,26,32,.82),rgba(6,26,32,.5) 70%,transparent);scrollbar-width:none;z-index:3}div.xs[hidden]{display:none}div.xs::-webkit-scrollbar{display:none}
+div.xs button{flex:1 0 60px;max-width:96px;height:62px;display:grid;place-items:center;align-content:center;gap:2px;border:0;border-radius:12px;background:#fff;color:var(--rd);font:inherit;font-size:14px;font-weight:700;line-height:1.35;cursor:pointer}div.xs button[aria-pressed=true]{background:var(--r);color:#fff}div.xs button:first-child{margin-inline-start:auto}div.xs button:last-child{margin-inline-end:auto}
+div.xs [data-x=bed],div.xs [data-x=list]{background:rgba(255,255,255,.16);color:#fff}
 .xpt{position:absolute;inset:0;overflow:hidden;pointer-events:none;direction:ltr;z-index:1}.xpt[hidden]{display:none}.xpt button{position:absolute;left:0;top:0;width:48px;height:48px;display:grid;place-items:center;padding:0;border:0;background:none;pointer-events:auto;cursor:pointer}
 .xpt i{width:24px;height:24px;border-radius:50%;background:rgba(18,121,143,.9);border:3px solid #fff;box-shadow:0 1px 8px rgba(6,26,32,.5);animation:xp 1.8s ease-in-out infinite}.xpt .dn i{background:var(--ok);animation:none}.xpt button:hover i{transform:scale(1.15);animation:none}@keyframes xp{50%{box-shadow:0 1px 8px rgba(6,26,32,.5),0 0 0 9px rgba(255,255,255,.28)}}
 .xf{position:absolute;inset:0;background:#0b2229;opacity:0;pointer-events:none;transition:opacity .34s;z-index:1}.xf.on{opacity:1}
@@ -11,4 +11,4 @@
 @media(max-width:360px){.xv span{padding:4px 5px}.xv b{font-size:13px}}@media(prefers-reduced-motion:reduce){.xpt i{animation:none}.xf{transition:none}}
 /* the same in the patient's room, where the monitor sits in the corner */
 .rm:not(.dk).land.xam .xs{left:auto;right:calc(6px + env(safe-area-inset-right));top:58px;bottom:0;background:none}.rm:not(.dk).land.xam .bub{right:auto;left:calc(10px + env(safe-area-inset-left));top:136px;width:32%;max-height:calc(100% - 150px)}
-.rm:not(.dk).land.xam .xs [data-x=bed],.rm:not(.dk).land.xam .xs [data-x=list]{background:rgba(6,26,32,.6)}.xs span{white-space:nowrap}.xs [data-x=bed] span{font-size:13px}
+.rm:not(.dk).land.xam .xs [data-x=bed],.rm:not(.dk).land.xam .xs [data-x=list]{background:rgba(6,26,32,.6)}div.xs span{white-space:nowrap}div.xs [data-x=bed] span{font-size:13px}
