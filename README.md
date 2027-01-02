@@ -37,7 +37,7 @@ Connect the domain there and turn on HTTPS. JSON, JS and WebP should be served c
 | `js/skill*.js`, `skl/` | Hands-on procedures |
 | `img/` | Medical pictures and instruments |
 | `lib/three.js` | three.js library |
-| `js/labdata.js`, `js/labphoto.js`, `dlab/lkit/` | Medical laboratory (`#lab`, `#lkit`): the text of 150 items, and the real photographs with their credits. An item with no entry in `labphoto.js` shows its 3D model. Models are in `js/lab3d.js`, working them by hand in `js/labplay.js` |
+| `js/labdata.js`, `js/labphoto.js`, `dlab/lkit/` | Medical laboratory (`#lab`, `#lkit`): the text of 150 items, and the real photographs with their credits. An item with no entry in `labphoto.js` shows its 3D model. Models are in `js/lab3d.js`, working them by hand in `js/labplay.js`. The walk-in room is `js/labroom3d.js`, its patients `js/labcase.js`, and how each machine works `js/labdeep.js` |
 | `licenses.txt` | Licences of third-party material |
 
 Every text data file explains its own format in the comment at the top.
