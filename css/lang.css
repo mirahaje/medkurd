@@ -9,3 +9,11 @@
 .iom .we,.l-en .iom .wk{display:none!important}.l-en .iom .we{display:block!important}
 .logo b{margin:0}
 .hb[hidden]{display:none!important}
+/* English: the small English line under a title is the title itself; arrows point the other way */
+.l-en :is(.crs .en,.part .nx .en,.opx .en,.les small[dir=ltr],.sjh .en){display:none!important}
+.l-en :is(.cv,.bck .ic,.crumb span){transform:scaleX(-1)}
+#lgn{position:fixed;z-index:40;inset:auto 16px calc(112px + env(safe-area-inset-bottom));width:fit-content;max-width:420px;margin:0 auto;padding:11px 18px;border-radius:18px;background:#0b3743;color:#fff;font-size:15px;line-height:1.5;text-align:center!important;box-shadow:0 12px 30px rgba(3,24,30,.4);pointer-events:none}#lgn[hidden]{display:none}
+.l-en .stage .tb b{direction:ltr;text-align:left!important}
+/* the picture of the body stands at the other side of the text */
+.l-en .ahr picture{left:auto;right:-12%}.l-en .ahr>div{padding-inline-start:20px}
+.l-en [data-v=dent] .en[dir=ltr],.l-en .v-dent .en[dir=ltr]{text-align:left!important}
