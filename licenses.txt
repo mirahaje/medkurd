@@ -80,7 +80,7 @@ carries advertising, replace the folder voice/ or ask the makers first.
 
 
 Photographs of laboratory equipment (dlab/lkit/*.webp, home/lab.webp is a crop of mac)
-From Wikimedia Commons. Made smaller, and cropped for the small list pictures. The pictures under CC BY-SA stay under the same licence.
+From Wikimedia Commons. Changed: made smaller, makers' names and labels painted over or blurred, and cropped for the small list pictures. The pictures under CC BY-SA stay under the same licence.
 digim: Timmesc, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), https://commons.wikimedia.org/wiki/File:ECHO_Revolve_Upright.jpg
 poccbc: Jakednb, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), https://commons.wikimedia.org/wiki/File:HemoScreen_CBC_analyzer_-_zfat_01.jpg
 apher: Andykatib, CC0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en), https://commons.wikimedia.org/wiki/File:Aurora_plasmapheresis_machine,_9_Apr_2024.jpg
