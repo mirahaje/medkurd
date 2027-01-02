@@ -19,7 +19,7 @@
 @media(prefers-reduced-motion:reduce){.vq.on .br rect{animation:none}}
 /* the first screen */
 .io{background:#030d10}.iov{background:linear-gradient(to top,#030d10 3%,rgba(3,13,16,.72) 24%,rgba(3,13,16,0) 48%)}.io0 p{letter-spacing:-.01em}.iohr{padding:0 16px 0 14px;border-radius:22px;background:rgba(5,24,30,.42);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.14)}.iosk{background:rgba(5,24,30,.42);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.14);font-weight:500}
-@media(max-aspect-ratio:18/25){.iom{flex-direction:row;align-items:flex-end;justify-content:center;gap:1.4vw;width:min(88vw,62svh)}.iom svg{width:auto;flex:573.3 1 0}.iom .m1{flex:670.8 1 0}.io0 p{margin-top:12px}}
+@media(max-aspect-ratio:18/25){.iom{flex-direction:row;align-items:flex-end;justify-content:center;gap:.5vw;width:min(88vw,62svh)}.iom svg{width:auto;flex:var(--w) 1 0}.io0 p{margin-top:12px}}
 .ioc .b{border-radius:28px!important}.ioc .b.o{border-width:1px;background:rgba(255,255,255,.12);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 @media(max-width:860px){.iol{bottom:calc(var(--sb) + 98px + env(safe-area-inset-bottom))!important}.ioc{width:100%;max-width:440px;padding-inline:20px;flex-wrap:nowrap}.ioc .b{padding-inline:12px;font-size:17px}.ioc .b:first-child{flex:1}}
 @media(max-height:480px){.io0>p,.ioc,.iol{display:none!important}.io0{padding-bottom:0}}

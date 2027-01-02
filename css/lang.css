@@ -1,0 +1,11 @@
+/* the choice of language, and what changes when the page runs from left to right */
+#lng{border:0;border-radius:18px;padding:26px 22px;width:min(380px,calc(100vw - 32px));text-align:center;background:#fff;color:#10313a;box-shadow:0 24px 70px #0008}
+#lng::backdrop{background:#04161dcc}
+#lng p{margin:0 0 4px;font:600 17px/1.6 Vazirmatn,Poppins,sans-serif}
+#lng div{display:grid;gap:10px;margin-top:18px}
+#lng button{min-height:56px;border:2px solid #cfe1e5;border-radius:14px;background:#fff;font:700 19px Vazirmatn,Poppins,sans-serif;color:#10313a;cursor:pointer}
+#lng button:hover,#lng button[aria-current]{border-color:#12798f;background:#e8f4f6}
+/* the big name on the first page: Kurdish letters, or Latin letters for English */
+.iom .we,.l-en .iom .wk{display:none!important}.l-en .iom .we{display:block!important}
+.logo b{margin:0}
+.hb[hidden]{display:none!important}

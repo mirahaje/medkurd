@@ -1,4 +1,4 @@
-# ChraMed: website source
+# Charakhwaz (چارەخواز): website source
 
 A static website: plain HTML, CSS and JavaScript (ES modules). No build step, no framework, no server code.
 Kurdish Sorani, right to left. All pages are views inside `index.html`, chosen by the hash (`#lessons`, `#quiz`, `#sim` ...).
